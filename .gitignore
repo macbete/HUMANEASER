@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+dist/
+*.app/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# PyInstaller
+*.spec.bak
+
+# IDE
+.vscode/
+.idea/

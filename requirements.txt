@@ -1,0 +1,6 @@
+numpy
+soundfile
+pedalboard
+scipy
+py2app
+ttkthemes
